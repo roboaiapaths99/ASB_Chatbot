@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ASB AI Advisor</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Floating Launcher -->
+
+    <button id="chat-toggle">
+        🔮
+    </button>
+
+    <!-- Chat Widget -->
+
+    <div id="chatbot">
+
+        <!-- Header -->
+
+        <div class="chat-header">
+
+            <div>
+
+                <h3>🔮 ASB AI Advisor</h3>
+
+                <small>
+                    ● Online • Numerology Expert
+                </small>
+
+            </div>
+
+            <button id="close-btn">
+                ✕
+            </button>
+
+        </div>
+
+        <!-- Progress Indicator -->
+        <div class="progress-container">
+            <div id="progress-bar"></div>
+        </div>
+
+        <!-- Chat Messages -->
+
+        <div id="chat-box"></div>
+
+        <!-- Input Area -->
+
+        <div class="input-area">
+
+            <input type="text" id="message" placeholder="Type here..." autocomplete="off" disabled>
+
+            <button id="send-button" onclick="sendMessage()" disabled>
+                ➤
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="app.js?v=asb-guided-v4"></script>
+
+</body>
+
+</html>
